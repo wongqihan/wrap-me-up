@@ -30,7 +30,7 @@ Think of it as "Spotify Wrapped" but for your actual life.
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/wrap-me-up.git
+    git clone https://github.com/wongqihan/wrap-me-up.git
     cd wrap-me-up
     ```
 
