@@ -2,7 +2,7 @@
   "name": "wrap-me-up",
   "version": "1.0.0",
   "description": "Quarterly Life Audit - Personal Review Application",
-  "private": true,
+  "private": false,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
