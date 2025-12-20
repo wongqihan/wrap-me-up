@@ -55,6 +55,32 @@ Think of it as "Spotify Wrapped" but for your actual life.
 
 ## Architecture
 
+```mermaid
+graph TD
+    User([🎅 User]) -->|Login| OAuth[Google OAuth 2.0]
+    User -->|View Report| UI[Next.js Frontend]
+    
+    subgraph "Data Aggregation Layer"
+        OAuth -->|Access Token| GCloud[Google Cloud APIs]
+        GCloud -->|Events| Cal[Calendar API]
+        GCloud -->|Emails| Mail[Gmail API]
+        GCloud -->|Places| Maps[Places API]
+    end
+    
+    subgraph "Intelligence Layer"
+        Cal & Mail & Maps -->|Raw Data| Preproc[Data Normalizer]
+        Preproc -->|Structured Context| AI["Gemini 2.0 Pro"]
+        AI -->|Quarterly Review| Insights[Strategic Insights]
+        AI -->|Sentiment Analysis| Mood[Mood Matrix]
+    end
+    
+    subgraph "Visualization Layer"
+        UI -->|Render| Leaflet[React Leaflet Map]
+        UI -->|Render| Charts[CSS Glassmorphism Cards]
+        Insights & Mood --> UI
+    end
+```
+
 -   **Framework**: Next.js 15 (App Router)
 -   **Styling**: Vanilla CSS Modules (Glassmorphism design)
 -   **AI**: Gemini 2.0 Pro (Text) & Imagen 3/4 (Visuals)
