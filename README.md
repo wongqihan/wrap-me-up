@@ -12,7 +12,7 @@ Think of it as "Spotify Wrapped" but for your actual life.
 -   **🗺️ Location Intelligence**: Visualizes where you spend your time (Home vs. Office vs. Third Places) on a map.
 -   **🎭 Mood Matrix**: Infers weekly mood patterns from email sentiment and subject lines.
 -   **🧾 Expense Habits**: Identifies your "Expensive Habit" based on receipt patterns in Gmail.
--   **🧠 AI Life Coach**: Uses Google's Gemini 2.0 Pro to synthesize all this data into a strategic life review, complete with a "Season Theme" and "Next Quarter Strategy".
+-   **🧠 AI Life Coach**: Uses Google's Gemini 3.0 Pro to synthesize all this data into a strategic life review, complete with a "Season Theme" and "Next Quarter Strategy".
 
 ## Getting Started
 
@@ -69,7 +69,7 @@ graph TD
     
     subgraph "Intelligence Layer"
         Cal & Mail & Maps -->|Raw Data| Preproc[Data Normalizer]
-        Preproc -->|Structured Context| AI["Gemini 2.0 Pro"]
+        Preproc -->|Structured Context| AI["Gemini 3.0 Pro"]
         AI -->|Quarterly Review| Insights[Strategic Insights]
         AI -->|Sentiment Analysis| Mood[Mood Matrix]
     end
